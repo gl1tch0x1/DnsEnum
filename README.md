@@ -19,6 +19,7 @@ Fast DNS Hunting tool developed in Bash Scripting. Just run the tool and have a 
   ```
   git clone https://github.com/gl1tch0x1/DnsEnum.git
   cd DnsEnum
+  chmod +x *
   ./DnsEnum.sh
   ```
   # Caution:
